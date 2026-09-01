@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Seungjik (Andy) / 이승직
+### Hi there 👋, I'm Seungjik / 이승직
 
 ---
 
